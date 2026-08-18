@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oceanic Beverages & Marketing Pvt. Ltd.</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#06b6d4',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+    <!-- Top Info Bar -->
+    <div class="bg-ocean-900 text-slate-200 text-xs py-2 px-6 hidden sm:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fa-solid fa-certificate text-amber-400 mr-2"></i>ISO 9001:2008 & 22000:2005 Certified | HACCP Certified</span>
+                <span><i class="fa-solid fa-phone text-ocean-500 mr-2"></i>+91 9820181432 / 022 2867 9097</span>
+            </div>
+            <div>
+                <span><i class="fa-solid fa-envelope text-ocean-500 mr-2"></i>info@oceanicmarketing.org</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 glass shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="#home" class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-ocean-700 to-ocean-500 flex items-center justify-center text-white text-xl font-bold shadow-lg">
+                            O
+                        </div>
+                        <div>
+                            <span class="text-xl font-bold tracking-tight text-ocean-900 block leading-tight">OCEANIC</span>
+                            <span class="text-xs tracking-widest text-ocean-600 font-semibold uppercase block">Beverages & Marketing</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#home" class="text-ocean-900 hover:text-ocean-600 transition">Home</a>
+                    <a href="#about" class="text-slate-600 hover:text-ocean-600 transition">About Us</a>
+                    <a href="#services" class="text-slate-600 hover:text-ocean-600 transition">Services</a>
+                    <a href="#vending-machines" class="text-slate-600 hover:text-ocean-600 transition">Vending Machines</a>
+                    <a href="#premixes" class="text-slate-600 hover:text-ocean-600 transition">Premixes</a>
+                    <a href="#contact" class="text-slate-600 hover:text-ocean-600 transition">Contact Us</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-ocean-600 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium">
+            <a href="#home" class="block py-2 text-ocean-900 hover:text-ocean-600">Home</a>
+            <a href="#about" class="block py-2 text-slate-600 hover:text-ocean-600">About Us</a>
+            <a href="#services" class="block py-2 text-slate-600 hover:text-ocean-600">Services</a>
+            <a href="#vending-machines" class="block py-2 text-slate-600 hover:text-ocean-600">Vending Machines</a>
+            <a href="#premixes" class="block py-2 text-slate-600 hover:text-ocean-600">Premixes</a>
+            <a href="#contact" class="block py-2 text-slate-600 hover:text-ocean-600">Contact Us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-ocean-900 via-ocean-800 to-slate-900 text-white py-24 lg:py-32 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#06b6d4_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-ocean-500/20 text-ocean-100 border border-ocean-500/30 px-3 py-1 rounded-full text-xs font-semibold">
+                        <i class="fa-solid fa-award text-amber-400"></i>
+                        <span>ISO 9001:2008 & 22000:2005 & HACCP Certified</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Swift Service, Quality Products & Refreshing Taste
+                    </h1>
+                    <p class="text-lg text-slate-300 font-light leading-relaxed">
+                        Leading the vending industry with over 2,500 machines deployed across Western India. State-of-the-art beverage and snack dispensing systems tailored for your workplace.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#vending-machines" class="bg-ocean-500 hover:bg-ocean-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg shadow-ocean-500/30 transition flex items-center">
+                            Explore Machines <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                        <a href="#contact" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-6 py-3 rounded-xl font-semibold backdrop-blur-sm transition">
+                            Get in Touch
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Stats Card Grid -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/10 text-center">
+                        <div class="text-4xl font-bold text-ocean-500 mb-1">2,500+</div>
+                        <div class="text-xs uppercase tracking-wider text-slate-300 font-medium">Machines Deployed</div>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/10 text-center">
+                        <div class="text-4xl font-bold text-amber-400 mb-1">7+</div>
+                        <div class="text-xs uppercase tracking-wider text-slate-300 font-medium">Years Field Experience</div>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/10 text-center">
+                        <div class="text-4xl font-bold text-amber-400 mb-1">100%</div>
+                        <div class="text-xs uppercase tracking-wider text-slate-300 font-medium">Honest Pricing</div>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/10 text-center">
+                        <div class="text-4xl font-bold text-ocean-500 mb-1">ISO</div>
+                        <div class="text-xs uppercase tracking-wider text-slate-300 font-medium">Quality Certified</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-ocean-600 uppercase tracking-widest mb-2">About Us</h2>
+                <h3 class="text-3xl font-bold text-slate-900">A Rapidly Growing Force in the Vending Industry</h3>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-4 text-slate-600 leading-relaxed text-justify">
+                    <p>
+                        We would like to introduce ourselves as a hard-working, dedicated, young, energetic, and aggressively growing organization in the vending industry. <strong class="text-slate-800">OCEANIC Beverages and Marketing Pvt. Ltd.</strong> was founded with the intention of giving swift service, quality products, and refreshing taste to our patrons at an honest price.
+                    </p>
+                    <p>
+                        Spearheaded by <strong class="text-slate-800">Baljit Singh Kaunsal (Director)</strong> and an energetic team, OBMPL constantly learns and innovates. Equipped with ISO 9001:2008 & 22000:2005 certifications and HACCP accreditation, we hold a strong base of more than 2,500 machines across Western India.
+                    </p>
+                    <p>
+                        Our major expansion came into the mainstream with the acquisition of the vending division of <strong class="text-slate-800">Godfrey Phillips</strong>. Beyond state-of-the-art machines, we supply premium tea and coffee premixes. We also offer Italian imported Bean-to-Cup machines that brew fresh tea and espresso from coffee beans, as well as versatile snack vending options.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 shadow-sm space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-ocean-100 text-ocean-600 flex items-center justify-center font-bold text-xl flex-shrink-0">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-slate-900 text-lg mb-1">Our Vision</h4>
+                            <p class="text-slate-600 text-sm">To innovate continuously with a promise to deliver quality products, helping our clients cope with hectic and challenging work environments.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center font-bold text-xl flex-shrink-0">
+                            <i class="fa-solid fa-mug-hot"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-slate-900 text-lg mb-1">Tailor-Made Recipe Module</h4>
+                            <p class="text-slate-600 text-sm">Our automatic machines house raw ingredients and dispense customized beverages tailored to individual taste profiles.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-4 bg-ocean-900 text-white rounded-xl flex items-center justify-between">
+                        <div>
+                            <p class="text-xs text-ocean-300 uppercase tracking-wider">Leadership</p>
+                            <p class="font-semibold">Baljit Singh Kaunsal</p>
+                            <p class="text-xs text-slate-300">Director, OBMPL</p>
+                        </div>
+                        <i class="fa-solid fa-user-tie text-3xl text-ocean-500"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-ocean-600 uppercase tracking-widest mb-2">Services & Solutions</h2>
+                <h3 class="text-3xl font-bold text-slate-900">End-to-End Vending Solutions</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-ocean-100 text-ocean-600 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-glass-water font-bold"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Hot & Cold Beverage Dispensing</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Dispensing Hot Chocolate, Soup, Cappuccino, Moccacino, as well as cold options like Nariyal Pani, Nimbu Pani, Flavoured Ice Tea, Cold Coffee, and Iso Lemon.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-ocean-100 text-ocean-600 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Bean to Cup Machines</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Imported from Italy, these sleek units grind fresh coffee beans on the spot and brew fresh tea using fresh or condensed milk options.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-ocean-100 text-ocean-600 flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-cookie-bite"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3">Snack Vending Machines</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Quality snack machines of various sizes suited for corporate offices, malls, banks, and educational institutions for quick break-time boosts.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vending Machines Specs Section -->
+    <section id="vending-machines" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-ocean-600 uppercase tracking-widest mb-2">Our Hardware</h2>
+                <h3 class="text-3xl font-bold text-slate-900">Vending Machines & Specifications</h3>
+                <p class="text-slate-600 text-sm mt-2">Engineered for quick service, precise temperature control, and easy maintenance.</p>
+            </div>
+
+            <!-- Ventura Highlights Banner -->
+            <div class="mb-12 bg-gradient-to-r from-ocean-900 to-ocean-800 text-white p-8 rounded-2xl shadow-lg">
+                <h4 class="text-xl font-bold mb-4 flex items-center">
+                    <i class="fa-solid fa-microchip text-ocean-500 mr-3"></i> Ventura Platform: Common Technical Features
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                    <div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm">
+                        <span class="font-semibold text-ocean-300 block">Electronics:</span> Very Stable, high-power JI Controller based.
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm">
+                        <span class="font-semibold text-ocean-300 block">Display & Keypad:</span> 16x2 backlit LCD with front door keypad.
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm">
+                        <span class="font-semibold text-ocean-300 block">Temperature & Counter:</span> Digitally displays temperature and drink consumption.
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm">
+                        <span class="font-semibold text-ocean-300 block">Smart Controls:</span> Powder/water ratio settings, coin mechanism & RF Smart Card interface.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Machines Specs Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Saeco Vending Machine -->
+                <div class="border border-slate-200 rounded-2xl bg-slate-50 flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-48 overflow-hidden bg-slate-200">
+                        <img src="https://oceanicmarketing.org/wp-content/uploads/2015/07/saeco-vending-machine.png" alt="Saeco Vending Machine" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="text-xl font-bold text-slate-900">Saeco Vending Machine</h4>
+                            <span class="text-xs bg-ocean-100 text-ocean-800 font-semibold px-2.5 py-1 rounded-full">Bean to Cup</span>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-600 divide-y divide-slate-200">
+                            <li class="pt-2 flex justify-between"><span>Dimensions:</span> <strong class="text-slate-800">15″ x 22″ x 26″</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Weight:</span> <strong class="text-slate-800">80 lbs</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Bean Hopper Capacity:</span> <strong class="text-slate-800">2 lbs., 13 oz.</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Stainless Water Boiler:</span> <strong class="text-slate-800">1 qt., 25 oz.</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Stainless Brew Boiler:</span> <strong class="text-slate-800">16 oz.</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mono Machine -->
+                <div class="border border-slate-200 rounded-2xl bg-slate-50 flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-48 overflow-hidden bg-slate-200">
+                        <img src="https://oceanicmarketing.org/wp-content/uploads/2015/07/quencher.png" alt="Mono Vending Machine" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="text-xl font-bold text-slate-900">Mono Vending Machine</h4>
+                            <span class="text-xs bg-ocean-100 text-ocean-800 font-semibold px-2.5 py-1 rounded-full">Single Canister</span>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-600 divide-y divide-slate-200">
+                            <li class="pt-2 flex justify-between"><span>Dimensions:</span> <strong class="text-slate-800">200 x 435 x 590 mm</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Weight:</span> <strong class="text-slate-800">20 kg</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Options / Canisters:</span> <strong class="text-slate-800">01 Option / 01 Canister</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Canister Capacity:</span> <strong class="text-slate-800">1.2 kg</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Water Tank:</span> <strong class="text-slate-800">2.5L (Bubble top/online)</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Power Consumption:</span> <strong class="text-slate-800">0.5 Units / Peak hr</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Quencher Machine -->
+                <div class="border border-slate-200 rounded-2xl bg-slate-50 flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-48 overflow-hidden bg-slate-200">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOiQ33TsParR3dSX4AKA_iKVyuvMmj12cSQ8QH6g2U3A&s=10" alt="Quencher Vending Machine" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="text-xl font-bold text-slate-900">Quencher Vending Machine</h4>
+                            <span class="text-xs bg-ocean-100 text-ocean-800 font-semibold px-2.5 py-1 rounded-full">Multi-Beverage</span>
+                        </div>
+                        <ul class="space-y-2 text-sm text-slate-600 divide-y divide-slate-200">
+                            <li class="pt-2 flex justify-between"><span>Dimensions:</span> <strong class="text-slate-800">460 x 650 x 720 mm</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Weight:</span> <strong class="text-slate-800">70 kg</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Options / Canisters:</span> <strong class="text-slate-800">04 Options / 04 Canisters</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Canister Capacity:</span> <strong class="text-slate-800">1.2 kg each</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Water Tank:</span> <strong class="text-slate-800">4.5L (Bubble top/online)</strong></li>
+                            <li class="pt-2 flex justify-between"><span>Power Consumption:</span> <strong class="text-slate-800">0.9 Units / Peak hr</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premixes Catalogue Section -->
+    <section id="premixes" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-xs font-bold text-ocean-600 uppercase tracking-widest mb-2">Our Products</h2>
+                <h3 class="text-3xl font-bold text-slate-900">Premixes & Supplies</h3>
+                <p class="text-slate-600 text-sm mt-2">Sugar-free and instant options available to suit all client preferences.</p>
+            </div>
+
+            <!-- Premix Filter Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-mug-hot text-amber-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Coffee Premix (Premium)</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-mug-hot text-amber-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Coffee Premix (Eco)</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-leaf text-emerald-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Tea Bag (Waghbakari / Tetley)</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-leaf text-emerald-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Instant Tea Premix (Premium) <br><span class="text-xs text-slate-400">(Elaichi/Ginger/Masala)</span></span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-leaf text-emerald-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Tea Premix (Eco) <br><span class="text-xs text-slate-400">(Elaichi/Ginger/Masala)</span></span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-leaf text-emerald-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Instant Tea Premix (Plain)</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-bowl-food text-red-500 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Tomato Soups</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-[#6f4e37] fa-mug-saucer text-amber-800 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Hot Chocolate</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-lemon text-yellow-500 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Black Lemon Tea</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-cow text-slate-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Dairy Whitener (Without Sugar)</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-cow text-slate-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Dairy Whitener (With Sugar)</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-cubes text-slate-400 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Grinded Sugar</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-seedling text-amber-900 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Pure Coffee & Coffee Beans</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-box-open text-amber-700 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Cocoa Powder</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-leaf text-emerald-500 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Green Tea Bag / Lemon Grass</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center space-x-3">
+                    <i class="fa-solid fa-whiskey-glass text-ocean-600 text-lg"></i>
+                    <span class="text-sm font-medium text-slate-800">Disposable Cups (Plastic/Paper 130ml)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div>
+                        <h2 class="text-xs font-bold text-ocean-600 uppercase tracking-widest mb-2">Get In Touch</h2>
+                        <h3 class="text-3xl font-bold text-slate-900">Contact Us</h3>
+                        <p class="text-slate-600 text-sm mt-2">Ready to equip your office or institution with state-of-the-art vending services?</p>
+                    </div>
+
+                    <div class="space-y-6 text-sm">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 rounded-lg bg-ocean-100 text-ocean-600 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-slate-900">Address</h4>
+                                <p class="text-slate-600">2002, Sky High Tower, Off Shankar Lane, Off Tank Road, Orlem, Malad (West), Mumbai – 400 064, Maharashtra, India.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 rounded-lg bg-ocean-100 text-ocean-600 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-slate-900">Phone Numbers</h4>
+                                <p class="text-slate-600">+91 9820181432</p>
+                                <p class="text-slate-600">022 2867 9097 / 022 6570 1712 / 022 2860 9694</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 rounded-lg bg-ocean-100 text-ocean-600 flex items-center justify-center flex-shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-slate-900">Email Addresses</h4>
+                                <p class="text-slate-600">info@oceanicmarketing.org</p>
+                                <p class="text-slate-600">baljit.s@oceanicmarketing.org</p>
+                                <p class="text-slate-600">oceanic.mktg@hotmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200">
+                    <h4 class="text-xl font-bold text-slate-900 mb-6">Send Us a Message</h4>
+                    <form id="contact-form" class="space-y-4" onsubmit="event.preventDefault(); alert('Thank you! Your message has been recorded.');">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Full Name</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-ocean-500 focus:outline-none text-sm" placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Email Address</label>
+                            <input type="email" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-ocean-500 focus:outline-none text-sm" placeholder="name@company.com">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Phone Number</label>
+                            <input type="tel" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-ocean-500 focus:outline-none text-sm" placeholder="+91 00000 00000">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Message</label>
+                            <textarea rows="4" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-ocean-500 focus:outline-none text-sm" placeholder="Tell us about your requirement..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-ocean-600 hover:bg-ocean-700 text-white font-semibold py-3 rounded-xl shadow-md transition">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ocean-900 text-slate-400 py-8 border-t border-ocean-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center text-xs space-y-4 sm:space-y-0">
+            <p>© 2015 - 2026 Oceanic Beverages & Marketing Pvt. Ltd. All Rights Reserved.</p>
+            <a href="#home" class="text-ocean-400 hover:text-white flex items-center space-x-1">
+                <span>Back to Top</span>
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Interactive JS for Mobile Menu -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
